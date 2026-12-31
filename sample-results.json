@@ -1,0 +1,50 @@
+{
+  "project": "Demand forecasting — retail replenishment",
+  "data": "Synthetic daily demand. Promotions are assumed known one day ahead.",
+  "evaluation": {
+    "one_day_ahead_mae_units": 10.29835474787479,
+    "seasonal_naive_mae_units": 14.30952380952381,
+    "relative_mae_change_percent": 28.031464324335914,
+    "wape_percent": 8.326709007810976,
+    "test_days": 84
+  },
+  "split": "Chronological; final 84 days, rolling one-day predictions using only previously observed actuals.",
+  "example_forecast": [
+    {
+      "date": "2024-12-24",
+      "units": 161,
+      "forecast": 155
+    },
+    {
+      "date": "2024-12-25",
+      "units": 169,
+      "forecast": 177
+    },
+    {
+      "date": "2024-12-26",
+      "units": 144,
+      "forecast": 149
+    },
+    {
+      "date": "2024-12-27",
+      "units": 122,
+      "forecast": 116
+    },
+    {
+      "date": "2024-12-28",
+      "units": 155,
+      "forecast": 144
+    },
+    {
+      "date": "2024-12-29",
+      "units": 139,
+      "forecast": 139
+    },
+    {
+      "date": "2024-12-30",
+      "units": 155,
+      "forecast": 157
+    }
+  ],
+  "decision": "Use one-day forecasts as a replenishment input; longer-horizon forecasts require recursive backtesting."
+}
